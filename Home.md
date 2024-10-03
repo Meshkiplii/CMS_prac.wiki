@@ -41,7 +41,7 @@ At the outset of this project, my focus was on creating a user-friendly interfac
 
 ### Conclusion
 Overall, this project has been an enriching learning experience, and I look forward to applying the skills I've acquired to future projects while exploring more advanced features and technologies. 
-Here’s the website I accomplished in 5 hours: 
-[Doctor Appointment](https://seekdoctor.netlify.app/)
+- Here’s the website I accomplished in 5 hours: 
+- [Doctor Appointment](https://seekdoctor.netlify.app/)
 
 ---
