@@ -1,9 +1,9 @@
 
-# # Learning Journal Entry
+# Learning Journal Entry
 
-## ## Project Title: Doctor Appointment Booking Website
+##Project Title: Doctor Appointment Booking Website
 
-### ### Project Overview
+###Project Overview
 This week, I dedicated my efforts to developing a doctor appointment booking website using React, Typescript, and Material-UI. The goal is to create a seamless and efficient platform for users to book appointments with doctors, manage their schedules, and explore the services offered.
 
 ### Initial Thoughts
