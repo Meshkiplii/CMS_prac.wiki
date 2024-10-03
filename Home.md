@@ -1,6 +1,6 @@
 
 # Learning Journal Entry
-
+**# Week 1.**
 ## Project Title: Doctor Appointment Booking Website
 
 ### Project Overview
@@ -10,8 +10,10 @@ This week, I dedicated my efforts to developing a doctor appointment booking web
 At the outset of this project, my focus was on creating a user-friendly interface that would facilitate easy appointment booking for patients. Key features envisioned included a responsive design, an appointment listing, and a fixed navigation bar for straightforward access to different site sections.
 
 ### Steps Taken
-1. **Watched Tutorials to Get Started with Website Development:**
+1. **Resources i used when getting Started with my Website:**
    - [Web Development Beginners Tutorial](https://youtu.be/SqcY0GlETPk?si=m-9ywaueute_5qjh)
+   - [Material UI Getting started](https://mui.com/material-ui/getting-started/)
+   - [React typescript Getting started](https://react.dev/learn/typescript)
 
 2. **Design and Planning:**
    - Outlined essential features for the website, including a homepage, appointment booking form, and informational pages like About Us and Contact Us.
