@@ -9,11 +9,13 @@ This week, I worked on developing a doctor appointment booking website using Rea
 At the beginning of this project, I aimed to create a user-friendly interface that would allow patients to easily book their appointments. I wanted to include features such as a responsive design, appointment listing, and a fixed navigation bar for easy access to different sections of the site.
 
 ** Steps Taken**
-_1. Design and Planning:_
+_1. Watched Tutorials to getting started with website development:_
+[Web development Begginers Tutorial](https://youtu.be/SqcY0GlETPk?si=m-9ywaueute_5qjh)
+_2. Design and Planning:_
    - Outlined the main features required for the website, including a homepage, appointment booking form, and informational pages like About Us and Contact Us.
    - Decided to use Material-UI for consistent styling and responsiveness.
 
-_2. Development:_
+_3. Development:_
    - Homepage: Created a welcoming homepage with a background image of a doctor and an invitation to book appointments. The content includes a brief introduction to the service.
    - Appointment Booking: Developed a booking form with fields for the patient's name, selected doctor, date, and time. Implemented local storage to save appointments so that users could view their upcoming appointments even after refreshing the page.
    - Navigation Bar: Designed a responsive navigation bar that includes links to the homepage, appointment booking, About Us, and Contact Us pages. Added hover effects for better user interaction.
