@@ -1,9 +1,9 @@
 
-# Learning Journal Entry
+# # Learning Journal Entry
 
-## Project Title: Doctor Appointment Booking Website
+## ## Project Title: Doctor Appointment Booking Website
 
-### Project Overview
+### ### Project Overview
 This week, I dedicated my efforts to developing a doctor appointment booking website using React, Typescript, and Material-UI. The goal is to create a seamless and efficient platform for users to book appointments with doctors, manage their schedules, and explore the services offered.
 
 ### Initial Thoughts
@@ -40,6 +40,8 @@ At the outset of this project, my focus was on creating a user-friendly interfac
 - Prepare for future iterations based on user feedback and expand the content of the About Us and Contact Us pages to better connect with users.
 
 ### Conclusion
-Overall, this project has been an enriching learning experience, and I look forward to applying the skills I've acquired to future projects while exploring more advanced features and technologies. Here’s the website I accomplished in 5 hours: [Doctor Appointment](https://seekdoctor.netlify.app/)
+Overall, this project has been an enriching learning experience, and I look forward to applying the skills I've acquired to future projects while exploring more advanced features and technologies. 
+Here’s the website I accomplished in 5 hours: 
+[Doctor Appointment](https://seekdoctor.netlify.app/)
 
 ---
